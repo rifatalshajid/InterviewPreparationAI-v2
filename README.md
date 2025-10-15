@@ -1,4 +1,4 @@
-# inprep_ai
+# interview preparations AI app
 
 A new Flutter project.
 
